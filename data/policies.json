@@ -1,0 +1,109 @@
+{
+  "region": "Philippines",
+  "region_standards": "Philippine Advertising Standards Council (ASC) Guidelines",
+  "men_health_focus": true,
+  "policies": [
+    {
+      "id": "PROHIBITED_CLAIMS",
+      "category": "Text",
+      "severity": "CRITICAL",
+      "description": "Prohibited medical/health claims per Philippine ASC standards",
+      "rules": [
+        {"id": "4.1.1", "keyword": "cure", "claim": "Cure claim", "severity": "CRITICAL"},
+        {"id": "4.1.2", "keyword": "miracle", "claim": "Miracle claim", "severity": "CRITICAL"},
+        {"id": "4.1.3", "keyword": "guarantee", "claim": "Guarantee claim", "severity": "CRITICAL"}
+      ]
+    },
+    {
+      "id": "REQUIRED_DISCLAIMERS",
+      "category": "Text",
+      "severity": "CRITICAL",
+      "description": "Required disclaimers",
+      "rules": [
+        {"id": "5.1.1", "requirement": "Medical consultation", "severity": "CRITICAL"},
+        {"id": "5.1.2", "requirement": "Results vary", "severity": "CRITICAL"}
+      ]
+    },
+    {
+      "id": "IMAGE_VIOLATIONS",
+      "category": "Image",
+      "severity": "WARNING",
+      "description": "Image content restrictions",
+      "rules": [
+        {"id": "6.1.1", "issue": "Before/after without disclaimer", "severity": "CRITICAL"}
+      ]
+    }
+  ],
+  "product_categories": [
+    {
+      "id": "ED",
+      "name": "Erectile Dysfunction",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Consult your doctor", "Results may vary"],
+      "philippines_note": "Highly sensitive - use clinical tone"
+    },
+    {
+      "id": "PROSTATE_HEALTH",
+      "name": "Prostate Health",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Consult your doctor"],
+      "philippines_note": "Age-appropriate messaging"
+    },
+    {
+      "id": "SEXUAL_WELLNESS",
+      "name": "Sexual Wellness",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Consult your doctor", "Results may vary"],
+      "philippines_note": "Very sensitive - dignity-focused required"
+    },
+    {
+      "id": "WEIGHT_LOSS",
+      "name": "Weight Loss",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Results may vary", "Consult your doctor"],
+      "philippines_note": "Health-positive, no body shaming"
+    },
+    {
+      "id": "HAIR_LOSS",
+      "name": "Hair Loss",
+      "sensitivity_level": "MEDIUM",
+      "required_disclaimers": ["Results may vary", "Consult your doctor"],
+      "philippines_note": "Supportive, normalize condition"
+    },
+    {
+      "id": "SKIN_CARE",
+      "name": "Skin Care",
+      "sensitivity_level": "MEDIUM",
+      "required_disclaimers": ["Results may vary"],
+      "philippines_note": "Professional, clinical tone"
+    },
+    {
+      "id": "MUSCLE_BUILDING",
+      "name": "Muscle Building",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Results require diet and exercise"],
+      "philippines_note": "Exercise/diet requirement mandatory"
+    },
+    {
+      "id": "ANTI_AGING_MEN",
+      "name": "Anti-Aging for Men",
+      "sensitivity_level": "MEDIUM",
+      "required_disclaimers": ["Results may vary"],
+      "philippines_note": "Age-positive messaging"
+    },
+    {
+      "id": "SPERM_HEALTH",
+      "name": "Sperm Health & Fertility",
+      "sensitivity_level": "HIGH",
+      "required_disclaimers": ["Consult fertility specialist"],
+      "philippines_note": "Cannot claim to cure infertility"
+    }
+  ],
+  "platforms": [
+    {"id": "META", "name": "Meta", "strictness": 10},
+    {"id": "FACEBOOK", "name": "Facebook", "strictness": 10},
+    {"id": "INSTAGRAM", "name": "Instagram", "strictness": 9},
+    {"id": "GOOGLE_ADS", "name": "Google Ads", "strictness": 8},
+    {"id": "TIKTOK", "name": "TikTok", "strictness": 8}
+  ]
+}
